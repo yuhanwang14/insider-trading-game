@@ -63,3 +63,8 @@ sh scripts/solve_all.sh
 | `insider/store.py` | reading and writing `results/` |
 | `scripts/` | one script per row of the table above, plus `solve.py` and `solve_all.sh` |
 | `results/` | stored equilibria |
+
+## AI statement
+
+Claude, acting as an agent, helped me write this code. The code was then tidied up for
+publication, which is why this repository has no earlier commit history.
